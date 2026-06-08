@@ -10,7 +10,7 @@ The objective of this project is to predict the **SalePrice** of houses based on
 ## Dataset
 
 - **Dataset Name:** Ames Housing Dataset  
-- **Source:** Kaggle - House Prices: Advanced Regression Techniques [web:89]  
+- **Source:** Kaggle - House Prices: Advanced Regression Techniques   
 - **Target Variable:** `SalePrice` 
 ### Features Used
 
