@@ -92,7 +92,7 @@ Through this project, the following concepts were revised and applied:
 ## Conclusion
 
 This project demonstrates a basic machine learning workflow for solving a regression problem using linear regression.  
-It also helped strengthen understanding of data preprocessing, visualization, model training, and performance evaluation.[web:130][web:132][web:133]
+It also helped strengthen understanding of data preprocessing, visualization, model training, and performance evaluation.
 
 ## Author
 
